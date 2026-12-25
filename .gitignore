@@ -1,0 +1,6 @@
+# 비밀키가 들어 있을 수 있는 파일
+.env*
+*.pem
+*.key
+credentials*.json
+.vercel/
